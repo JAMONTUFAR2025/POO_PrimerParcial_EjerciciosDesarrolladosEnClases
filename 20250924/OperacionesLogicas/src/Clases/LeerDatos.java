@@ -22,8 +22,6 @@ public class LeerDatos
 
         // Imprimir en consola
         System.out.println("Entero: " + num + ". Decimal: " + num2 + " Texto: " + texto);
-
-        sc.close();
     }
 
 
